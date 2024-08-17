@@ -1,5 +1,4 @@
-**username**: RemoteController
-**parola**: ABCabc
+**username**: RemoteController, **parola**: ABCabc
 
 _**TODO**_: Instructiuni instalare RaspberyOS
 
