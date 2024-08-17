@@ -1,3 +1,5 @@
+**TODO**: link Diagrame: coggle.it
+
 **MVP 1.0 deadline 30 August 2024**
 ![](https://github.com/ABC-practica-2024/BlackPearl/blob/main/Files/Diagrams/Diagrama%20MVP%201.0.jpg)
 
